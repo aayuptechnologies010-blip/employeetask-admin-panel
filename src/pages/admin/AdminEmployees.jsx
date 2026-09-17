@@ -291,7 +291,7 @@ export default function AdminEmployees() {
               <div className="grid grid-cols-1 gap-3">
                 <Field label="Allowed Login From" type="datetime-local" fkey="loginAllowedFrom" form={form} errors={errors} onChange={handleFieldChange} />
                 <Field label="Allowed Login Until" type="datetime-local" fkey="loginAllowedUntil" form={form} errors={errors} onChange={handleFieldChange} />
-
+                <Field label="First Login Deadline" type="datetime-local" fkey="firstLoginDeadline" form={form} errors={errors} onChange={handleFieldChange} />
               </div>
             </div>
             <div className="flex justify-end gap-3 pt-1">

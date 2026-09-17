@@ -20,6 +20,13 @@ const request = async (method, path, body) => {
       localStorage.removeItem("apex_token");
       window.location.href = "/login?reason=deactivated";
     }
+    
+    // Auto logout on token expiration / unauthorized
+    if (res.status === 401) {
+      localStorage.removeItem("apex_token");
+      window.location.href = "/login";
+    }
+
     throw new Error(data.message || "Request failed");
   }
   return data;
